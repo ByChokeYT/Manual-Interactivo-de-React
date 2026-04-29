@@ -7,14 +7,11 @@ import ThemeProvider from '@/provider/ThemeProvider.jsx'
 import { Header } from './components/Header.jsx'
 import { Footer } from './components/Footer.jsx'
 import { Stars } from './components/Stars.jsx'
+import { BackToTop } from './components/BackToTop.jsx'
 import { Suspense, lazy } from 'react'
 
-const BuyBook = lazy(() =>
-  import('./components/BuyBook.jsx').then(m => ({ default: m.BuyBook }))
-)
-
 const SITE_URL = 'https://reactjs.wiki'
-const DEFAULT_TITLE = 'React.js Wiki - Preguntas y respuestas de React'
+const DEFAULT_TITLE = 'Manual de preguntas de React - ByChoke'
 const DEFAULT_DESCRIPTION =
   'Aprende React con preguntas de entrevista y conceptos clave explicados en espanol con ejemplos practicos.'
 
@@ -22,10 +19,10 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: DEFAULT_TITLE,
-    template: '%s | React.js Wiki',
+    template: '%s | Manual de preguntas de React',
   },
   description: DEFAULT_DESCRIPTION,
-  applicationName: 'React.js Wiki',
+  applicationName: 'Manual de preguntas de React',
   icons: {
     icon: [
       { url: '/favicon.ico', media: '(prefers-color-scheme: light)' },
@@ -57,7 +54,7 @@ export const metadata = {
     type: 'website',
     locale: 'es_ES',
     url: SITE_URL,
-    siteName: 'React.js Wiki',
+    siteName: 'Manual de preguntas de React',
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     images: [
@@ -71,8 +68,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@midudev',
-    creator: '@midudev',
+    site: '@ByChokeYT',
+    creator: '@ByChokeYT',
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     images: ['/og.jpg'],
@@ -99,6 +96,12 @@ export default async function RootLayout({ children }) {
         <ThemeContextProvider>
           <ThemeProvider>
             <div className='relative flex min-h-screen flex-col overflow-x-clip bg-[#fafbff] text-slate-900 dark:bg-[#0a0f1a] dark:text-slate-100'>
+              {/* Background Accents */}
+              <div className='pointer-events-none absolute inset-0 -z-10'>
+                <div className='absolute -left-[10%] -top-[10%] h-[40%] w-[40%] rounded-full bg-blue-500/5 blur-[120px] dark:bg-blue-400/5' />
+                <div className='absolute -right-[10%] bottom-[10%] h-[45%] w-[45%] rounded-full bg-indigo-500/5 blur-[120px] dark:bg-indigo-400/5' />
+                <div className='absolute inset-0 opacity-[0.03] mix-blend-overlay dark:opacity-[0.05]' style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E")` }} />
+              </div>
               <a href='#main-content' className='skip-link'>
                 Saltar al contenido
               </a>
@@ -115,9 +118,7 @@ export default async function RootLayout({ children }) {
                 {children}
               </main>
               <Footer />
-              <Suspense fallback={null}>
-                <BuyBook />
-              </Suspense>
+              <BackToTop />
             </div>
           </ThemeProvider>
         </ThemeContextProvider>

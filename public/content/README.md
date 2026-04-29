@@ -12,7 +12,7 @@ Es una biblioteca muy popular y es usada por muchas empresas como Facebook, Netf
 
 Enlaces de interés:
 
-- [Curso de React.js](https://midu.link/react)
+- [Curso de React.js](https://bychokeportafolio.netlify.app/react)
 - [Documentación oficial de React en Español](https://es.reactjs.org/)
 - [Introduction to React.js de Facebook (2013)](https://www.youtube.com/watch?v=XxVg_s8xAms)
 - [Documentación oficial de React actualizada](https://beta.reactjs.org/) en inglés
@@ -203,7 +203,7 @@ Debe considerarse además que al usar cualquier expresión JavaScript dentro de 
 Para usarlo, indicamos el nombre del componente y le pasamos las props que queremos:
 
 <pre><code class="language-jsx"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span><span class="token class-name">Button</span></span> <span class="token attr-name">text</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>Haz clic aquí<span class="token punctuation">"</span></span> <span class="token punctuation">/></span></span>
-<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span><span class="token class-name">Button</span></span> <span class="token attr-name">text</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>Seguir a @midudev<span class="token punctuation">"</span></span> <span class="token punctuation">/></span></span></code></pre>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span><span class="token class-name">Button</span></span> <span class="token attr-name">text</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>Seguir a @ByChokeYT<span class="token punctuation">"</span></span> <span class="token punctuation">/></span></span></code></pre>
 
 Las props son una forma de parametrizar nuestros componentes igual que hacemos con las funciones. Podemos pasarle cualquier tipo de dato a un componente, incluso otros componentes.
 
@@ -1082,7 +1082,7 @@ Por un lado podemos crear módulos exportándolos por defecto:
 <span class="token keyword">import</span> sayHi <span class="token keyword">from</span> <span class="token string">'./sayHi.js'</span>
 
 <span class="token comment">// al ser el módulo exportado por defecto podríamos usar otro nombre</span>
-<span class="token keyword">import</span> miduHi <span class="token keyword">from</span> <span class="token string">'./sayHi.js'</span></code></pre>
+<span class="token keyword">import</span> ByChokeHi <span class="token keyword">from</span> <span class="token string">'./sayHi.js'</span></code></pre>
 
 También podemos hacer exportaciones nombradas de módulos, de forma que un módulo tiene un nombre asignado y para importarlo necesitamos usar exactamente el nombre usado al exportarlo:
 
@@ -1152,7 +1152,7 @@ Las _funciones flecha_ o _arrow function_ fueron añadidas a JavaScript en el es
 Pero además del cambio de sintaxis existen otras características de las funciones flechas que se usan constantemente en React.
 
 <pre><code class="language-js"><span class="token comment">// return implícito al escribir una sola línea</span>
-<span class="token keyword">const</span> <span class="token function-variable function">getName</span> <span class="token operator">=</span> <span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=></span> <span class="token string">'midudev'</span>
+<span class="token keyword">const</span> <span class="token function-variable function">getName</span> <span class="token operator">=</span> <span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=></span> <span class="token string">'ByChokeYT'</span>
 
 <span class="token comment">// ahorro de parentésis para función de un parámetro</span>
 <span class="token keyword">const</span> <span class="token function-variable function">duplicateNumber</span> <span class="token operator">=</span> <span class="token parameter">num</span> <span class="token operator">=></span> num <span class="token operator">*</span> <span class="token number">2</span>
@@ -1278,17 +1278,17 @@ Vamos a revisar algunos de los métodos más usados:
 <span class="token keyword">const</span> networks <span class="token operator">=</span> <span class="token punctuation">[</span>
   <span class="token punctuation">{</span>
     <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'youtube'</span><span class="token punctuation">,</span>
-    <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://midu.tube'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://youtube.com/@ByChokeYT'</span><span class="token punctuation">,</span>
     <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">true</span>
   <span class="token punctuation">}</span><span class="token punctuation">,</span>
   <span class="token punctuation">{</span>
     <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'twitter'</span><span class="token punctuation">,</span>
-    <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://twitter.com/midudev'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://twitter.com/ByChokeYT'</span><span class="token punctuation">,</span>
     <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">true</span>
   <span class="token punctuation">}</span><span class="token punctuation">,</span>
   <span class="token punctuation">{</span>
     <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'instagram'</span><span class="token punctuation">,</span>
-    <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://instagram.com/midu.dev'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://instagram.com/bychokeportafolio.netlify.app'</span><span class="token punctuation">,</span>
     <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">false</span>
   <span class="token punctuation">}</span>
 <span class="token punctuation">]</span>
@@ -1298,9 +1298,9 @@ Vamos a revisar algunos de los métodos más usados:
 networks<span class="token punctuation">.</span><span class="token function">map</span><span class="token punctuation">(</span><span class="token parameter">singleNetwork</span> <span class="token operator">=></span> singleNetwork<span class="token punctuation">.</span>url<span class="token punctuation">)</span>
 <span class="token comment">// Resultado:</span>
   <span class="token punctuation">[</span>
-    <span class="token string">'https://midu.tube'</span><span class="token punctuation">,</span>
-    <span class="token string">'https://twitter.com/midudev'</span><span class="token punctuation">,</span>
-    <span class="token string">'https://instagram.com/midu.dev'</span>
+    <span class="token string">'https://youtube.com/@ByChokeYT'</span><span class="token punctuation">,</span>
+    <span class="token string">'https://twitter.com/ByChokeYT'</span><span class="token punctuation">,</span>
+    <span class="token string">'https://instagram.com/bychokeportafolio.netlify.app'</span>
   <span class="token punctuation">]</span>
 
 <span class="token comment">// con .filter podemos filtrar elementos de un array que no</span>
@@ -1309,15 +1309,15 @@ networks<span class="token punctuation">.</span><span class="token function">map
 networks<span class="token punctuation">.</span><span class="token function">filter</span><span class="token punctuation">(</span><span class="token parameter">singleNetwork</span> <span class="token operator">=></span> singleNetwork<span class="token punctuation">.</span>needsUpdate <span class="token operator">===</span> <span class="token boolean">true</span><span class="token punctuation">)</span>
 <span class="token comment">// Resultado:</span>
 <span class="token punctuation">[</span>
-  <span class="token punctuation">{</span> <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'youtube'</span><span class="token punctuation">,</span> <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://midu.tube'</span><span class="token punctuation">,</span> <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">true</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
-  <span class="token punctuation">{</span> <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'twitter'</span><span class="token punctuation">,</span> <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://twitter.com/midudev'</span><span class="token punctuation">,</span> <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">true</span> <span class="token punctuation">}</span>
+  <span class="token punctuation">{</span> <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'youtube'</span><span class="token punctuation">,</span> <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://youtube.com/@ByChokeYT'</span><span class="token punctuation">,</span> <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">true</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token punctuation">{</span> <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'twitter'</span><span class="token punctuation">,</span> <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://twitter.com/ByChokeYT'</span><span class="token punctuation">,</span> <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">true</span> <span class="token punctuation">}</span>
 <span class="token punctuation">]</span>
 
 <span class="token comment">// con .find podemos buscar un elemento de un array que</span>
 <span class="token comment">// cumpla la condición definida en el callback</span>
 networks<span class="token punctuation">.</span><span class="token function">find</span><span class="token punctuation">(</span><span class="token parameter">singleNetwork</span> <span class="token operator">=></span> singleNetwork<span class="token punctuation">.</span>id <span class="token operator">===</span> <span class="token string">'youtube'</span><span class="token punctuation">)</span>
 <span class="token comment">// Resultado:</span>
-<span class="token punctuation">{</span> <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'youtube'</span><span class="token punctuation">,</span> <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://midu.tube'</span><span class="token punctuation">,</span> <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">true</span> <span class="token punctuation">}</span>
+<span class="token punctuation">{</span> <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token string">'youtube'</span><span class="token punctuation">,</span> <span class="token literal-property property">url</span><span class="token operator">:</span> <span class="token string">'https://youtube.com/@ByChokeYT'</span><span class="token punctuation">,</span> <span class="token literal-property property">needsUpdate</span><span class="token operator">:</span> <span class="token boolean">true</span> <span class="token punctuation">}</span>
 
 <span class="token comment">// con .some podemos revisar si algún elemento del array cumple una condición</span>
 networks<span class="token punctuation">.</span><span class="token function">some</span><span class="token punctuation">(</span><span class="token parameter">singleNetwork</span> <span class="token operator">=></span> singleNetwork<span class="token punctuation">.</span>id <span class="token operator">===</span> <span class="token string">'tiktok'</span><span class="token punctuation">)</span> <span class="token comment">// false</span>
@@ -1342,50 +1342,50 @@ console<span class="token punctuation">.</span><span class="token function">log<
 
 Esto mismo lo podemos conseguir con un objeto, de forma que podemos expandir todas sus propiedades en otro objeto de forma muy sencilla.
 
-<pre><code class="language-js"><span class="token keyword">const</span> midu <span class="token operator">=</span> <span class="token punctuation">{</span> <span class="token literal-property property">name</span><span class="token operator">:</span> <span class="token string">'Miguel'</span><span class="token punctuation">,</span> <span class="token literal-property property">twitter</span><span class="token operator">:</span> <span class="token string">'@midudev'</span> <span class="token punctuation">}</span>
-<span class="token keyword">const</span> miduWithNewInfo <span class="token operator">=</span> <span class="token punctuation">{</span>
-  <span class="token operator">...</span>midu<span class="token punctuation">,</span>
-  <span class="token literal-property property">youtube</span><span class="token operator">:</span> <span class="token string">'https://youtube.com/midudev'</span><span class="token punctuation">,</span>
+<pre><code class="language-js"><span class="token keyword">const</span> ByChoke <span class="token operator">=</span> <span class="token punctuation">{</span> <span class="token literal-property property">name</span><span class="token operator">:</span> <span class="token string">'Miguel'</span><span class="token punctuation">,</span> <span class="token literal-property property">twitter</span><span class="token operator">:</span> <span class="token string">'@ByChokeYT'</span> <span class="token punctuation">}</span>
+<span class="token keyword">const</span> ByChokeWithNewInfo <span class="token operator">=</span> <span class="token punctuation">{</span>
+  <span class="token operator">...</span>ByChoke<span class="token punctuation">,</span>
+  <span class="token literal-property property">youtube</span><span class="token operator">:</span> <span class="token string">'https://youtube.com/ByChokeYT'</span><span class="token punctuation">,</span>
   <span class="token literal-property property">books</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">'Aprende React'</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
 <span class="token punctuation">}</span>
-console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span>miduWithNewInfo<span class="token punctuation">)</span>
+console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span>ByChokeWithNewInfo<span class="token punctuation">)</span>
 <span class="token comment">// {</span>
 <span class="token comment">//   name: 'Miguel',</span>
-<span class="token comment">//   twitter: '@midudev',</span>
-<span class="token comment">//   youtube: 'https://youtube.com/midudev',</span>
+<span class="token comment">//   twitter: '@ByChokeYT',</span>
+<span class="token comment">//   youtube: 'https://youtube.com/ByChokeYT',</span>
 <span class="token comment">//   books: [ 'Aprende React' ]</span>
 <span class="token comment">// }</span></code></pre>
 
 Es importante notar que esto hace una copia, sí, pero superficial. Si tuviéramos objetos anidados dentro del objeto entonces deberíamos tener en cuenta que podríamos mutar la referencia. Veamos un ejemplo.
 
-<pre><code class="language-js"><span class="token keyword">const</span> midu <span class="token operator">=</span> <span class="token punctuation">{</span>
+<pre><code class="language-js"><span class="token keyword">const</span> ByChoke <span class="token operator">=</span> <span class="token punctuation">{</span>
   <span class="token literal-property property">name</span><span class="token operator">:</span> <span class="token string">'Miguel'</span><span class="token punctuation">,</span>
-  <span class="token literal-property property">twitter</span><span class="token operator">:</span> <span class="token string">'@midudev'</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">twitter</span><span class="token operator">:</span> <span class="token string">'@ByChokeYT'</span><span class="token punctuation">,</span>
   <span class="token literal-property property">experience</span><span class="token operator">:</span> <span class="token punctuation">{</span>
     <span class="token literal-property property">years</span><span class="token operator">:</span> <span class="token number">18</span><span class="token punctuation">,</span>
     <span class="token literal-property property">focus</span><span class="token operator">:</span> <span class="token string">'javascript'</span><span class="token punctuation">,</span>
   <span class="token punctuation">}</span><span class="token punctuation">,</span>
 <span class="token punctuation">}</span>
 
-<span class="token keyword">const</span> miduWithNewInfo <span class="token operator">=</span> <span class="token punctuation">{</span>
-  <span class="token operator">...</span>midu<span class="token punctuation">,</span>
-  <span class="token literal-property property">youtube</span><span class="token operator">:</span> <span class="token string">'https://youtube.com/midudev'</span><span class="token punctuation">,</span>
+<span class="token keyword">const</span> ByChokeWithNewInfo <span class="token operator">=</span> <span class="token punctuation">{</span>
+  <span class="token operator">...</span>ByChoke<span class="token punctuation">,</span>
+  <span class="token literal-property property">youtube</span><span class="token operator">:</span> <span class="token string">'https://youtube.com/ByChokeYT'</span><span class="token punctuation">,</span>
   <span class="token literal-property property">books</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">'Aprende React'</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
 <span class="token punctuation">}</span>
 
 <span class="token comment">// cambiamos un par de propiedades de la "copia" del objeto</span>
-miduWithNewInfo<span class="token punctuation">.</span>name <span class="token operator">=</span> <span class="token string">'Miguel Ángel'</span>
-miduWithNewInfo<span class="token punctuation">.</span>experience<span class="token punctuation">.</span>years <span class="token operator">=</span> <span class="token number">19</span>
+ByChokeWithNewInfo<span class="token punctuation">.</span>name <span class="token operator">=</span> <span class="token string">'Miguel Ángel'</span>
+ByChokeWithNewInfo<span class="token punctuation">.</span>experience<span class="token punctuation">.</span>years <span class="token operator">=</span> <span class="token number">19</span>
 
 <span class="token comment">// hacemos un console.log del objeto inicial</span>
-console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span>midu<span class="token punctuation">)</span>
+console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span>ByChoke<span class="token punctuation">)</span>
 
 <span class="token comment">// en la consola veremos que el nombre no se ha modificado</span>
 <span class="token comment">// en el objeto original pero los años de experiencia sí</span>
 <span class="token comment">// ya que hemos mutado la referencia original</span>
 <span class="token comment">// {</span>
 <span class="token comment">//   name: 'Miguel',</span>
-<span class="token comment">//   twitter: '@midudev',</span>
+<span class="token comment">//   twitter: '@ByChokeYT',</span>
 <span class="token comment">//   experience: { years: 19, focus: 'javascript' }</span>
 <span class="token comment">// }</span></code></pre>
 
@@ -1405,20 +1405,20 @@ La sintaxis `...` hace tiempo que funciona en JavaScript en los parámetros de u
 
 Ahora el operador rest también se puede utilizar para agrupar el resto de propiedades un objeto o iterable. Esto puede ser útil para extraer un elemento en concreto del objeto o el iterable y crear una copia superficial del resto en una nueva variable.
 
-<pre><code class="language-js"><span class="token keyword">const</span> midu <span class="token operator">=</span> <span class="token punctuation">{</span>
+<pre><code class="language-js"><span class="token keyword">const</span> ByChoke <span class="token operator">=</span> <span class="token punctuation">{</span>
   <span class="token literal-property property">name</span><span class="token operator">:</span> <span class="token string">'Miguel'</span><span class="token punctuation">,</span>
-  <span class="token literal-property property">twitter</span><span class="token operator">:</span> <span class="token string">'@midudev'</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">twitter</span><span class="token operator">:</span> <span class="token string">'@ByChokeYT'</span><span class="token punctuation">,</span>
   <span class="token literal-property property">experience</span><span class="token operator">:</span> <span class="token punctuation">{</span>
     <span class="token literal-property property">years</span><span class="token operator">:</span> <span class="token number">18</span><span class="token punctuation">,</span>
     <span class="token literal-property property">focus</span><span class="token operator">:</span> <span class="token string">'javascript'</span><span class="token punctuation">,</span>
   <span class="token punctuation">}</span><span class="token punctuation">,</span>
 <span class="token punctuation">}</span>
 
-<span class="token keyword">const</span> <span class="token punctuation">{</span> name<span class="token punctuation">,</span> <span class="token operator">...</span>restOfMidu <span class="token punctuation">}</span> <span class="token operator">=</span> midu
+<span class="token keyword">const</span> <span class="token punctuation">{</span> name<span class="token punctuation">,</span> <span class="token operator">...</span>restOfByChoke <span class="token punctuation">}</span> <span class="token operator">=</span> ByChoke
 
-console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span>restOfMidu<span class="token punctuation">)</span>
+console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span>restOfByChoke<span class="token punctuation">)</span>
 <span class="token comment">// -> {</span>
-<span class="token comment">//   twitter: '@midudev',</span>
+<span class="token comment">//   twitter: '@ByChokeYT',</span>
 <span class="token comment">//   experience: {</span>
 <span class="token comment">//     years: 18,</span>
 <span class="token comment">//     focus: 'javascript'</span>
@@ -1672,7 +1672,7 @@ En entrevistas suele valorarse que conozcas ambos enfoques, pero que puedas just
 
 **Referencias:**
 
-- [Tweet de midudev donde muestra que los componentes funcionales se transpilan mejor que los de clases.](https://twitter.com/midudev/status/1065516163856310272)
+- [Tweet de ByChokeYT donde muestra que los componentes funcionales se transpilan mejor que los de clases.](https://twitter.com/ByChokeYT/status/1065516163856310272)
 
 
 
@@ -3251,7 +3251,7 @@ Te permite clonar un elemento React y añadirle o modificar las props que recibe
 <span class="token keyword">const</span> <span class="token function-variable function">Hello</span> <span class="token operator">=</span> <span class="token punctuation">(</span><span class="token parameter"><span class="token punctuation">{</span> name <span class="token punctuation">}</span></span><span class="token punctuation">)</span> <span class="token operator">=></span> <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>h1</span><span class="token punctuation">></span></span><span class="token plain-text">Hello </span><span class="token punctuation">{</span>name<span class="token punctuation">}</span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>h1</span><span class="token punctuation">></span></span>
 
 <span class="token keyword">const</span> <span class="token function-variable function">App</span> <span class="token operator">=</span> <span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=></span> <span class="token punctuation">{</span>
-  <span class="token keyword">const</span> element <span class="token operator">=</span> <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span><span class="token class-name">Hello</span></span> <span class="token attr-name">name</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">'</span>midudev<span class="token punctuation">'</span></span> <span class="token punctuation">/></span></span>
+  <span class="token keyword">const</span> element <span class="token operator">=</span> <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span><span class="token class-name">Hello</span></span> <span class="token attr-name">name</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">'</span>ByChokeYT<span class="token punctuation">'</span></span> <span class="token punctuation">/></span></span>
 
   <span class="token keyword">return</span> <span class="token punctuation">(</span>
     <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>div</span><span class="token punctuation">></span></span><span class="token plain-text">
@@ -3262,7 +3262,7 @@ Te permite clonar un elemento React y añadirle o modificar las props que recibe
   <span class="token punctuation">)</span>
 <span class="token punctuation">}</span></code></pre>
 
-En este ejemplo, clonamos `element` que tenía la prop `midudev` y le pasamos una prop `name` diferente cada vez. Esto renderizará tres veces el componente `Hello` con los nombres `TMChein`, `Madeval` y `Gorusuke`. Sin rastro de la prop original.
+En este ejemplo, clonamos `element` que tenía la prop `ByChokeYT` y le pasamos una prop `name` diferente cada vez. Esto renderizará tres veces el componente `Hello` con los nombres `TMChein`, `Madeval` y `Gorusuke`. Sin rastro de la prop original.
 
 Puede ser útil para modificar un elemento que ya nos viene de un componente padre y del que no tenemos posibilidad de re-crear con el componente.
 
@@ -3828,7 +3828,7 @@ Por eso el siguiente código es incorrecto:
   <span class="token comment">// de forma condicional, creamos un estado con el hook useState</span>
   <span class="token comment">// lo que rompe la regla de los hooks</span>
   <span class="token keyword">if</span> <span class="token punctuation">(</span>count <span class="token operator">></span> <span class="token number">0</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
-    <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'midu'</span><span class="token punctuation">)</span>
+    <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'ByChoke'</span><span class="token punctuation">)</span>
   <span class="token punctuation">}</span>
 
   <span class="token keyword">return</span> <span class="token punctuation">(</span>
@@ -3848,7 +3848,7 @@ También el siguiente código sería incorrecto, aunque no lo parezca, ya que es
   <span class="token comment">// ya que salimos de la ejecución aquí</span>
   <span class="token keyword">if</span> <span class="token punctuation">(</span>count <span class="token operator">===</span> <span class="token number">0</span><span class="token punctuation">)</span> <span class="token keyword">return</span> <span class="token keyword">null</span>
 
-  <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'midu'</span><span class="token punctuation">)</span>
+  <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'ByChoke'</span><span class="token punctuation">)</span>
 
   <span class="token keyword">return</span> <span class="token punctuation">(</span>
     <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>div</span><span class="token punctuation">></span></span><span class="token plain-text">
@@ -3864,7 +3864,7 @@ Para arreglar este error, como hemos comentado antes, debes asegurarte de que lo
 <pre><code class="language-jsx"><span class="token keyword">function</span> <span class="token function">Counter</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
   <span class="token keyword">const</span> <span class="token punctuation">[</span>count<span class="token punctuation">,</span> setCount<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token number">0</span><span class="token punctuation">)</span>
   <span class="token comment">// movemos el hook useState antes del if</span>
-  <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'midu'</span><span class="token punctuation">)</span>
+  <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'ByChoke'</span><span class="token punctuation">)</span>
 
   <span class="token keyword">if</span> <span class="token punctuation">(</span>count <span class="token operator">===</span> <span class="token number">0</span><span class="token punctuation">)</span> <span class="token keyword">return</span> <span class="token keyword">null</span>
 
@@ -4104,7 +4104,7 @@ Por ejemplo:
 <pre><code class="language-jsx"><span class="token keyword">import</span> React<span class="token punctuation">,</span> <span class="token punctuation">{</span> useState <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'react'</span>
 
 <span class="token keyword">function</span> <span class="token function">OneWayBindingExample</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
-  <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'midu'</span><span class="token punctuation">)</span>
+  <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'ByChoke'</span><span class="token punctuation">)</span>
 
   <span class="token keyword">return</span> <span class="token punctuation">(</span>
     <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>div</span><span class="token punctuation">></span></span><span class="token plain-text">
@@ -4120,7 +4120,7 @@ Por ejemplo:
 
 <span class="token keyword">export</span> <span class="token keyword">default</span> OneWayBindingExample</code></pre>
 
-_En este ejemplo, el componente tiene un estado inicial llamado **name** con el valor **midu**. La función **setName** se utiliza para actualizar el estado **name** cuando se produce un evento **onChange** en el input. Sin embargo, la **vista** (la linea que muestra **Hello, {name}**) no tiene la capacidad de actualizar el estado **name**._
+_En este ejemplo, el componente tiene un estado inicial llamado **name** con el valor **ByChoke**. La función **setName** se utiliza para actualizar el estado **name** cuando se produce un evento **onChange** en el input. Sin embargo, la **vista** (la linea que muestra **Hello, {name}**) no tiene la capacidad de actualizar el estado **name**._
 
 **Two-Way Binding** _(Enlace bidireccional)_:
 
@@ -4131,7 +4131,7 @@ Por ejemplo:
 <pre><code class="language-jsx"><span class="token keyword">import</span> React<span class="token punctuation">,</span> <span class="token punctuation">{</span> useState <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'react'</span>
 
 <span class="token keyword">function</span> <span class="token function">TwoWayBindingExample</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
-  <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'midu'</span><span class="token punctuation">)</span>
+  <span class="token keyword">const</span> <span class="token punctuation">[</span>name<span class="token punctuation">,</span> setName<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token string">'ByChoke'</span><span class="token punctuation">)</span>
 
   <span class="token keyword">return</span> <span class="token punctuation">(</span>
     <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>div</span><span class="token punctuation">></span></span><span class="token plain-text">
@@ -4148,7 +4148,7 @@ Por ejemplo:
 
 <span class="token keyword">export</span> <span class="token keyword">default</span> TwoWayBindingExample</code></pre>
 
-_En este ejemplo, el componente tiene un estado inicial llamado **name** con el valor **midu**. La función **setName** se utiliza para actualizar el estado **name** cuando se produce un evento **onChange** en el input, y se puede ver reflejado en el valor del input. Sin embargo, en este caso se está utilizando el atributo **value** para que el valor del input sea actualizado con el valor del estado, es decir, se está actualizando tanto el estado como el input._
+_En este ejemplo, el componente tiene un estado inicial llamado **name** con el valor **ByChoke**. La función **setName** se utiliza para actualizar el estado **name** cuando se produce un evento **onChange** en el input, y se puede ver reflejado en el valor del input. Sin embargo, en este caso se está utilizando el atributo **value** para que el valor del input sea actualizado con el valor del estado, es decir, se está actualizando tanto el estado como el input._
 
 **Por si no quedó claro:**
 

@@ -1,4 +1,4 @@
-import { LEVELS } from '../constants.js'
+import { LEVELS } from '../../utils/constants.js'
 import {
   IconAntennaBars2,
   IconAntennaBars3,

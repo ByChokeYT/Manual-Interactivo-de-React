@@ -1,13 +1,13 @@
 <div align='center'>
   <img height="60" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/539px-React-icon.svg.png">
-  <h1>Preguntas de entrevista para React</h1>
+  <h1>Manual de preguntas de React</h1>
 
 <i>De cero a experto. Con respuestas detalladas en Español 🇪🇸</i>
 
 <sup>Deja tu :star: si te gusta el proyecto.</sup>
 
-<strong>Streams</strong> de programación en Twitch: [twitch.tv/midudev](https://twitch.tv/midudev)<br />
-<strong>Comunidad</strong> de desarrollo en Discord: [discord.gg/midudev](https://discord.gg/midudev)
+<strong>Streams</strong> de programación en Twitch: [twitch.tv/ByChokeYT](https://twitch.tv/ByChokeYT)<br />
+<strong>Comunidad</strong> de desarrollo en Discord: [discord.gg/ByChokeYT](https://discord.gg/ByChokeYT)
 
 </div>
 
@@ -173,7 +173,7 @@ Es una biblioteca muy popular y es usada por muchas empresas como Facebook, Netf
 
 Enlaces de interés:
 
-- [Curso de React.js](https://midu.link/react)
+- [Curso de React.js](https://ByChoke.link/react)
 - [Documentación oficial de React en Español](https://es.reactjs.org/)
 - [Introduction to React.js de Facebook (2013)](https://www.youtube.com/watch?v=XxVg_s8xAms)
 - [Documentación oficial de React actualizada](https://beta.reactjs.org/) en inglés
@@ -379,7 +379,7 @@ Para usarlo, indicamos el nombre del componente y le pasamos las props que quere
 
 ```jsx
 <Button text="Haz clic aquí" />
-<Button text="Seguir a @midudev" />
+<Button text="Seguir a @ByChokeYT" />
 ```
 
 Las props son una forma de parametrizar nuestros componentes igual que hacemos con las funciones. Podemos pasarle cualquier tipo de dato a un componente, incluso otros componentes.
@@ -1318,9 +1318,9 @@ _React Native_, por ejemplo, haría lo mismo, pero para dispositivos móviles.
 
 **Para aprender y dominar React necesitas saber JavaScript.** A diferencia de otros frameworks y bibliotecas, como _Angular_ y _Vue_, que se basan en su propio _DSL_ (Domain-Specific Language), React usa una extensión de la sintaxis de JavaScript llamada _JSX_. Más adelante lo veremos en detalle pero, al final, no deja de ser azúcar sintáctico para escribir menos JavaScript.
 
-**En React todo es JavaScript.** Para bien y para mal. Este libro da por sentados unos conocimientos previos del lenguaje de programación pero antes de empezar vamos a hacer un pequeño repaso por algunas de las características más importantes que necesitarás conocer.
+**En React todo es JavaScript.** Para bien y para mal. esta guía da por sentados unos conocimientos previos del lenguaje de programación pero antes de empezar vamos a hacer un pequeño repaso por algunas de las características más importantes que necesitarás conocer.
 
-**Si ya dominas JavaScript puedes saltarte este capítulo** y continuar con el libro, pero recuerda que siempre podrás revisar este capítulo como referencia.
+**Si ya dominas JavaScript puedes saltarte este capítulo** y continuar con la guía, pero recuerda que siempre podrás revisar este capítulo como referencia.
 
 ##### EcmaScript Modules o ESModules
 
@@ -1340,7 +1340,7 @@ export default sayHi (message) {
 import sayHi from './sayHi.js'
 
 // al ser el módulo exportado por defecto podríamos usar otro nombre
-import miduHi from './sayHi.js'
+import ByChokeHi from './sayHi.js'
 ```
 
 También podemos hacer exportaciones nombradas de módulos, de forma que un módulo tiene un nombre asignado y para importarlo necesitamos usar exactamente el nombre usado al exportarlo:
@@ -1374,7 +1374,7 @@ document.querySelector('button').addEventListener('click', () => {
 
 Los imports dinámicos son útiles también cuando trabajamos con empaquetadores como Webpack o Vite, ya que esto creará unos _chunks_ (fragmentos) que se cargarán fuera del bundle general. ¿El objetivo? Mejorar el rendimiento de la aplicación.
 
-Existen más sintaxis para trabajar con módulos, pero con saber las que hemos visto ya sería suficiente para seguir el libro.
+Existen más sintaxis para trabajar con módulos, pero con saber las que hemos visto ya sería suficiente para seguir la guía.
 
 **¿Por qué es importante?**
 
@@ -1420,7 +1420,7 @@ Pero además del cambio de sintaxis existen otras características de las funcio
 
 ```js
 // return implícito al escribir una sola línea
-const getName = () => 'midudev'
+const getName = () => 'ByChokeYT'
 
 // ahorro de parentésis para función de un parámetro
 const duplicateNumber = num => num * 2
@@ -1431,7 +1431,7 @@ const newNumbers = numbers.map(n => n / 2)
 console.log(newNumbers) // [1, 2, 3]
 ```
 
-También tiene algunos cambios respecto al valor de `this` pero, aunque es aconsejable dominarlo, no es realmente necesario para poder seguir con garantías el libro.
+También tiene algunos cambios respecto al valor de `this` pero, aunque es aconsejable dominarlo, no es realmente necesario para poder seguir con garantías la guía.
 
 **¿Por qué es importante?**
 
@@ -1556,17 +1556,17 @@ Vamos a revisar algunos de los métodos más usados:
 const networks = [
   {
     id: 'youtube',
-    url: 'https://midu.tube',
+    url: 'https://ByChoke.tube',
     needsUpdate: true
   },
   {
     id: 'twitter',
-    url: 'https://twitter.com/midudev',
+    url: 'https://twitter.com/ByChokeYT',
     needsUpdate: true
   },
   {
     id: 'instagram',
-    url: 'https://instagram.com/midu.dev',
+    url: 'https://instagram.com/bychokeportafolio.netlify.app',
     needsUpdate: false
   }
 ]
@@ -1576,9 +1576,9 @@ const networks = [
 networks.map(singleNetwork => singleNetwork.url)
 // Resultado:
   [
-    'https://midu.tube',
-    'https://twitter.com/midudev',
-    'https://instagram.com/midu.dev'
+    'https://ByChoke.tube',
+    'https://twitter.com/ByChokeYT',
+    'https://instagram.com/bychokeportafolio.netlify.app'
   ]
 
 // con .filter podemos filtrar elementos de un array que no
@@ -1587,15 +1587,15 @@ networks.map(singleNetwork => singleNetwork.url)
 networks.filter(singleNetwork => singleNetwork.needsUpdate === true)
 // Resultado:
 [
-  { id: 'youtube', url: 'https://midu.tube', needsUpdate: true },
-  { id: 'twitter', url: 'https://twitter.com/midudev', needsUpdate: true }
+  { id: 'youtube', url: 'https://ByChoke.tube', needsUpdate: true },
+  { id: 'twitter', url: 'https://twitter.com/ByChokeYT', needsUpdate: true }
 ]
 
 // con .find podemos buscar un elemento de un array que
 // cumpla la condición definida en el callback
 networks.find(singleNetwork => singleNetwork.id === 'youtube')
 // Resultado:
-{ id: 'youtube', url: 'https://midu.tube', needsUpdate: true }
+{ id: 'youtube', url: 'https://ByChoke.tube', needsUpdate: true }
 
 // con .some podemos revisar si algún elemento del array cumple una condición
 networks.some(singleNetwork => singleNetwork.id === 'tiktok') // false
@@ -1624,17 +1624,17 @@ console.log(allNetworks)
 Esto mismo lo podemos conseguir con un objeto, de forma que podemos expandir todas sus propiedades en otro objeto de forma muy sencilla.
 
 ```js
-const midu = { name: 'Miguel', twitter: '@midudev' }
-const miduWithNewInfo = {
-  ...midu,
-  youtube: 'https://youtube.com/midudev',
+const ByChoke = { name: 'Miguel', twitter: '@ByChokeYT' }
+const ByChokeWithNewInfo = {
+  ...ByChoke,
+  youtube: 'https://youtube.com/ByChokeYT',
   books: ['Aprende React'],
 }
-console.log(miduWithNewInfo)
+console.log(ByChokeWithNewInfo)
 // {
 //   name: 'Miguel',
-//   twitter: '@midudev',
-//   youtube: 'https://youtube.com/midudev',
+//   twitter: '@ByChokeYT',
+//   youtube: 'https://youtube.com/ByChokeYT',
 //   books: [ 'Aprende React' ]
 // }
 ```
@@ -1642,34 +1642,34 @@ console.log(miduWithNewInfo)
 Es importante notar que esto hace una copia, sí, pero superficial. Si tuviéramos objetos anidados dentro del objeto entonces deberíamos tener en cuenta que podríamos mutar la referencia. Veamos un ejemplo.
 
 ```js
-const midu = {
+const ByChoke = {
   name: 'Miguel',
-  twitter: '@midudev',
+  twitter: '@ByChokeYT',
   experience: {
     years: 18,
     focus: 'javascript',
   },
 }
 
-const miduWithNewInfo = {
-  ...midu,
-  youtube: 'https://youtube.com/midudev',
+const ByChokeWithNewInfo = {
+  ...ByChoke,
+  youtube: 'https://youtube.com/ByChokeYT',
   books: ['Aprende React'],
 }
 
 // cambiamos un par de propiedades de la "copia" del objeto
-miduWithNewInfo.name = 'Miguel Ángel'
-miduWithNewInfo.experience.years = 19
+ByChokeWithNewInfo.name = 'Miguel Ángel'
+ByChokeWithNewInfo.experience.years = 19
 
 // hacemos un console.log del objeto inicial
-console.log(midu)
+console.log(ByChoke)
 
 // en la consola veremos que el nombre no se ha modificado
 // en el objeto original pero los años de experiencia sí
 // ya que hemos mutado la referencia original
 // {
 //   name: 'Miguel',
-//   twitter: '@midudev',
+//   twitter: '@ByChokeYT',
 //   experience: { years: 19, focus: 'javascript' }
 // }
 ```
@@ -1693,20 +1693,20 @@ function suma(...allArguments) {
 Ahora el operador rest también se puede utilizar para agrupar el resto de propiedades un objeto o iterable. Esto puede ser útil para extraer un elemento en concreto del objeto o el iterable y crear una copia superficial del resto en una nueva variable.
 
 ```js
-const midu = {
+const ByChoke = {
   name: 'Miguel',
-  twitter: '@midudev',
+  twitter: '@ByChokeYT',
   experience: {
     years: 18,
     focus: 'javascript',
   },
 }
 
-const { name, ...restOfMidu } = midu
+const { name, ...restOfByChoke } = ByChoke
 
-console.log(restOfMidu)
+console.log(restOfByChoke)
 // -> {
-//   twitter: '@midudev',
+//   twitter: '@ByChokeYT',
 //   experience: {
 //     years: 18,
 //     focus: 'javascript'
@@ -1736,7 +1736,7 @@ De esta forma, en lugar de revisar si las propiedades existen para poder acceder
 const author = {
   name: 'Miguel',
   libro: {
-    name: 'Aprendiendo React',
+    name: 'React Portfolio',
   },
   writeBook() {
     return 'Writing!'
@@ -1979,7 +1979,7 @@ En entrevistas suele valorarse que conozcas ambos enfoques, pero que puedas just
 
 **Referencias:**
 
-- [Tweet de midudev donde muestra que los componentes funcionales se transpilan mejor que los de clases.](https://twitter.com/midudev/status/1065516163856310272)
+- [Tweet de ByChokeYT donde muestra que los componentes funcionales se transpilan mejor que los de clases.](https://twitter.com/ByChokeYT/status/1065516163856310272)
 
 **[⬆ Volver a índice](#índice)**
 
@@ -3689,7 +3689,7 @@ import { cloneElement } from 'react'
 const Hello = ({ name }) => <h1>Hello {name}</h1>
 
 const App = () => {
-  const element = <Hello name='midudev' />
+  const element = <Hello name='ByChokeYT' />
 
   return (
     <div>
@@ -3701,7 +3701,7 @@ const App = () => {
 }
 ```
 
-En este ejemplo, clonamos `element` que tenía la prop `midudev` y le pasamos una prop `name` diferente cada vez. Esto renderizará tres veces el componente `Hello` con los nombres `TMChein`, `Madeval` y `Gorusuke`. Sin rastro de la prop original.
+En este ejemplo, clonamos `element` que tenía la prop `ByChokeYT` y le pasamos una prop `name` diferente cada vez. Esto renderizará tres veces el componente `Hello` con los nombres `TMChein`, `Madeval` y `Gorusuke`. Sin rastro de la prop original.
 
 Puede ser útil para modificar un elemento que ya nos viene de un componente padre y del que no tenemos posibilidad de re-crear con el componente.
 
@@ -4298,7 +4298,7 @@ function Counter() {
   // de forma condicional, creamos un estado con el hook useState
   // lo que rompe la regla de los hooks
   if (count > 0) {
-    const [name, setName] = useState('midu')
+    const [name, setName] = useState('ByChoke')
   }
 
   return (
@@ -4320,7 +4320,7 @@ function Counter() {
   // ya que salimos de la ejecución aquí
   if (count === 0) return null
 
-  const [name, setName] = useState('midu')
+  const [name, setName] = useState('ByChoke')
 
   return (
     <div>
@@ -4338,7 +4338,7 @@ Para arreglar este error, como hemos comentado antes, debes asegurarte de que lo
 function Counter() {
   const [count, setCount] = useState(0)
   // movemos el hook useState antes del if
-  const [name, setName] = useState('midu')
+  const [name, setName] = useState('ByChoke')
 
   if (count === 0) return null
 
@@ -4598,7 +4598,7 @@ Por ejemplo:
 import React, { useState } from 'react'
 
 function OneWayBindingExample() {
-  const [name, setName] = useState('midu')
+  const [name, setName] = useState('ByChoke')
 
   return (
     <div>
@@ -4615,7 +4615,7 @@ function OneWayBindingExample() {
 export default OneWayBindingExample
 ```
 
-_En este ejemplo, el componente tiene un estado inicial llamado **name** con el valor **midu**. La función **setName** se utiliza para actualizar el estado **name** cuando se produce un evento **onChange** en el input. Sin embargo, la **vista** (la linea que muestra **Hello, {name}**) no tiene la capacidad de actualizar el estado **name**._
+_En este ejemplo, el componente tiene un estado inicial llamado **name** con el valor **ByChoke**. La función **setName** se utiliza para actualizar el estado **name** cuando se produce un evento **onChange** en el input. Sin embargo, la **vista** (la linea que muestra **Hello, {name}**) no tiene la capacidad de actualizar el estado **name**._
 
 **Two-Way Binding** _(Enlace bidireccional)_:
 
@@ -4627,7 +4627,7 @@ Por ejemplo:
 import React, { useState } from 'react'
 
 function TwoWayBindingExample() {
-  const [name, setName] = useState('midu')
+  const [name, setName] = useState('ByChoke')
 
   return (
     <div>
@@ -4645,7 +4645,7 @@ function TwoWayBindingExample() {
 export default TwoWayBindingExample
 ```
 
-_En este ejemplo, el componente tiene un estado inicial llamado **name** con el valor **midu**. La función **setName** se utiliza para actualizar el estado **name** cuando se produce un evento **onChange** en el input, y se puede ver reflejado en el valor del input. Sin embargo, en este caso se está utilizando el atributo **value** para que el valor del input sea actualizado con el valor del estado, es decir, se está actualizando tanto el estado como el input._
+_En este ejemplo, el componente tiene un estado inicial llamado **name** con el valor **ByChoke**. La función **setName** se utiliza para actualizar el estado **name** cuando se produce un evento **onChange** en el input, y se puede ver reflejado en el valor del input. Sin embargo, en este caso se está utilizando el atributo **value** para que el valor del input sea actualizado con el valor del estado, es decir, se está actualizando tanto el estado como el input._
 
 **Por si no quedó claro:**
 

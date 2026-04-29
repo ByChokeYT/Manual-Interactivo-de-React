@@ -15,7 +15,7 @@ export const Head = ({ title, description, ogImage }) => {
       <meta property='og:type' content='website' />
       <meta property='og:locale' content='es_ES' />
       <meta name='twitter:card' content='summary_large_image' />
-      <meta name='twitter:creator' content='@midudev' />
+      <meta name='twitter:creator' content='@ByChokeYT' />
       <meta name='twitter:title' content={title} />
       <meta name='twitter:description' content={description} />
       <link

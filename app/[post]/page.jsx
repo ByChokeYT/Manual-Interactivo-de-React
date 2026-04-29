@@ -6,6 +6,10 @@ import { Pill } from '../components/Pill.jsx'
 import { ButtonRead } from '../components/ButtonRead.jsx'
 import { Quiz } from '../components/Quiz.jsx'
 import { IconArrowLeft, IconArrowRight, IconBrain } from '@tabler/icons-react'
+import { ReadingProgress } from '../components/ReadingProgress.jsx'
+import { CodeBlockManager } from '../components/CodeBlockManager.jsx'
+
+import { TestModeWrapper } from '../components/TestModeWrapper.jsx'
 
 const DESCRIPTION_MAX_LENGTH = 160
 
@@ -67,6 +71,8 @@ export default async function Post(props) {
 
   return (
     <>
+      <ReadingProgress />
+      <CodeBlockManager />
       <header className='relative pt-10'>
         <div className='flex flex-row gap-2 pb-4'>
           <Pill level={level} />
@@ -79,10 +85,7 @@ export default async function Post(props) {
           {title}
         </h1>
       </header>
-      <article
-        className='prose max-w-none pb-4 [&>hr]:hidden [&>h1]:text-3xl [&>h1]:font-bold [&>h1]:text-blue-900 [&>h1]:pb-8 [&>p]:pb-6 [&>p]:text-lg md:[&>p]:text-xl [&>p>strong]:bg-yellow-50 dark:[&>p>strong]:bg-yellow-950 [&_a]:text-blue-700 dark:[&_a]:text-blue-300 [&_a:hover]:underline [&>ul>li]:list-disc [&>ul]:text-lg md:[&>ul]:text-xl [&>ul]:text-blue-900 dark:[&>ul]:text-blue-200 [&>ul]:pb-4 [&>ul>li]:ml-5 [&>ul]:space-y-3 [&>pre]:overflow-x-auto  [&>pre]:rounded-xl [&>pre]:text-white [&>pre]:mb-8 [&>pre]:p-8 [&>pre]:bg-slate-800'
-        dangerouslySetInnerHTML={{ __html: content }}
-      />
+      <TestModeWrapper htmlContent={content} />
       <section className='mt-12 rounded-2xl border border-slate-200/80 bg-linear-to-b from-white to-slate-50/80 p-6 shadow-[0_1px_3px_rgb(0_0_0/4%),0_8px_24px_rgb(15_23_42/6%)] md:p-8 dark:border-slate-700/60 dark:from-slate-900 dark:to-slate-900/80 dark:shadow-[0_0_0_1px_rgb(255_255_255/6%),0_8px_24px_rgb(0_0_0/30%)]'>
         <div className='mb-6 flex items-center gap-3'>
           <span className='inline-flex h-9 w-9 items-center justify-center rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-500/15 dark:text-blue-400'>

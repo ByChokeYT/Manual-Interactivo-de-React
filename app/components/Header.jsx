@@ -13,7 +13,6 @@ import { Title } from './Title.jsx'
 import ThemeToggle from './ThemeToggle'
 
 import { useEventListener } from '../../hooks/useEventListener'
-import counter from '../../public/content/counter.json'
 
 export function Header({ children }) {
   const pathname = usePathname()
@@ -68,6 +67,17 @@ export function Header({ children }) {
     setRead(readStorage.length)
   }, [])
 
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+        e.preventDefault()
+        searchInputRef.current?.focus()
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [])
+
   const handleSelect = result => {
     if (result) router.push(`/${result.id}/#content`)
   }
@@ -80,12 +90,6 @@ export function Header({ children }) {
           className='absolute right-0 top-2 z-20 flex items-center gap-x-3 rounded-full border border-slate-200/80 bg-white/80 px-2 py-1.5 shadow-sm backdrop-blur-md dark:border-slate-700/80 dark:bg-slate-900/80'
         >
           <ThemeToggle />
-          {children}
-          <Link href='/questions'>
-            <span className='inline-flex rounded-full border border-transparent px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-[0.15em] text-slate-600 transition hover:border-blue-200 hover:bg-blue-50 hover:text-blue-700 dark:text-slate-300 dark:hover:border-blue-500/35 dark:hover:bg-blue-500/10 dark:hover:text-blue-300'>
-              Leidas {read}/{counter.total}
-            </span>
-          </Link>
         </nav>
       )}
 
@@ -141,6 +145,11 @@ export function Header({ children }) {
             type='search'
             displayValue={element => element?.text}
           />
+          <div className='absolute right-4 top-4 hidden md:flex items-center gap-1 text-xs font-medium text-slate-400 dark:text-slate-500'>
+            <kbd className='rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 font-sans dark:border-slate-700 dark:bg-slate-800'>Ctrl</kbd>
+            <span>+</span>
+            <kbd className='rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 font-sans dark:border-slate-700 dark:bg-slate-800'>K</kbd>
+          </div>
         </label>
 
         {results.length > 0 && (
@@ -161,6 +170,7 @@ export function Header({ children }) {
                   text.slice(bestMatch[0], bestMatch[1] + 1) +
                   '</mark>' +
                   text.slice(bestMatch[1] + 1)
+                html = html.replace(/<mark class="bg-yellow-300 dark:text-black">/g, '<mark class="bg-blue-100 text-blue-900 dark:bg-blue-500/30 dark:text-blue-100 rounded-sm">')
               }
 
               return (
@@ -168,13 +178,12 @@ export function Header({ children }) {
                   {({ active, selected }) => (
                     <span
                       className={`block p-4 text-slate-900 hover:bg-blue-50 dark:text-slate-100 dark:hover:bg-blue-500/12 ${active ? 'bg-blue-50 dark:bg-blue-500/12' : 'bg-transparent dark:bg-transparent'}`}
-                      href={`/${id}/#content`}
                     >
                       {selected && (
                         <span className='sr-only'>Seleccionado</span>
                       )}
                       <strong
-                        className='text-slate-950 dark:text-white'
+                        className='text-slate-950 dark:text-white font-medium'
                         dangerouslySetInnerHTML={{ __html: html }}
                       />
                     </span>
@@ -183,6 +192,12 @@ export function Header({ children }) {
               )
             })}
           </Combobox.Options>
+        )}
+
+        {searchInputRef.current?.value && results.length === 0 && (
+          <div className='absolute z-50 w-full rounded-2xl border border-slate-200 bg-white p-6 text-center text-slate-500 shadow-xl dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400'>
+            <p>No hemos encontrado resultados para tu búsqueda.</p>
+          </div>
         )}
       </Combobox>
     </header>

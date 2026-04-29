@@ -3,6 +3,7 @@
   "version": "1.0.1",
   "description": "",
   "private": true,
+  "author": "bychoke <choque151.jlc@gmail.com>",
   "engines": {
     "node": "22.x"
   },
@@ -16,12 +17,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/midudev/preguntas-entrevista-react.git"
+    "url": "git+https://github.com/ByChokeYT/Manual-Interactivo-de-React.git"
   },
   "bugs": {
-    "url": "https://github.com/midudev/preguntas-entrevista-react/issues"
+    "url": "https://github.com/ByChokeYT/Manual-Interactivo-de-React/issues"
   },
-  "homepage": "https://github.com/midudev/preguntas-entrevista-react#readme",
+  "homepage": "https://github.com/ByChokeYT/Manual-Interactivo-de-React#readme",
   "devDependencies": {
     "@tailwindcss/postcss": "4.2.2",
     "@types/node": "25.6.0",

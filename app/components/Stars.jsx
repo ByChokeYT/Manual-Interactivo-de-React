@@ -6,7 +6,7 @@ const fetchGitHubStars = () => {
   if (cached) return cached
 
   return fetch(
-    'https://api.github.com/repos/midudev/preguntas-entrevista-react'
+    'https://api.github.com/users/ByChokeYT'
   )
     .then(res => res.json())
     .then(response => {
@@ -27,7 +27,7 @@ export async function Stars({ empty }) {
   return (
     <a
       className='flex items-center gap-x-1 rounded-full px-1 py-0.5 text-xs font-semibold text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
-      href='https://github.com/midudev/preguntas-entrevista-react'
+      href='https://github.com/ByChokeYT'
       target='_blank'
       rel='noreferrer'
       aria-label={`${formatNumber(stars)} estrellas en GitHub`}
